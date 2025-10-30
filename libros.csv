@@ -1,0 +1,151 @@
+id_libro,titulo,autores,año,genero,descripcion
+1,Introducción a los Algoritmos,Thomas H. Cormen;Charles E. Leiserson,2009,Tecnología,Libro fundamental sobre algoritmos y estructuras de datos
+2,El Hobbit,J.R.R. Tolkien,1937,Fantasía,Aventura de Bilbo Bolsón en la Tierra Media
+3,Cien años de soledad,Gabriel García Márquez,1967,Realismo mágico,Historia de la familia Buendía en Macondo
+4,1984,George Orwell,1949,Distopía,Sociedad totalitaria bajo vigilancia constante
+5,Crimen y castigo,Fiódor Dostoyevski,1866,Novela psicológica,Dilemas morales de Raskolnikov tras un crimen
+6,Orgullo y prejuicio,Jane Austen,1813,Romance,Romance y crítica social en la Inglaterra del siglo XIX
+7,Inteligencia Artificial: Un enfoque moderno,Stuart Russell;Peter Norvig,2010,Tecnología,Texto completo sobre inteligencia artificial moderna
+8,Los juegos del hambre,Suzanne Collins,2008,Ciencia ficción,Jóvenes en un juego mortal televisado
+9,El código Da Vinci,Dan Brown,2003,Misterio,Búsqueda del Santo Grial con simbolismo religioso
+10,El señor de los anillos,J.R.R. Tolkien,1954,Fantasía,Épica trilogía de fantasía sobre el Anillo Único
+11,El principito,Antoine de Saint-Exupéry,1943,Infantil,Reflexiones sobre la amistad y la vida
+12,Don Quijote de la Mancha,Miguel de Cervantes,1605,Clásico,Las aventuras del ingenioso hidalgo
+13,Harry Potter y la piedra filosofal,J.K. Rowling,1997,Fantasía,El inicio de la saga del joven mago
+14,La sombra del viento,Carlos Ruiz Zafón,2001,Misterio,Misterio en la Barcelona de posguerra
+15,El alquimista,Paulo Coelho,1988,Autoayuda,Viaje espiritual de un pastor andaluz
+16,La Odisea,Homero,-800,Clásico,El viaje de Odiseo de regreso a Ítaca
+17,La Divina Comedia,Dante Alighieri,1320,Clásico,"Viaje por el Infierno, Purgatorio y Paraíso"
+18,El arte de la guerra,Sun Tzu,-500,Filosofía,Tratado militar sobre estrategia y táctica
+19,Sapiens: De animales a dioses,Yuval Noah Harari,2011,Historia,Historia de la humanidad desde la revolución cognitiva
+20,Homo Deus,Yuval Noah Harari,2015,Historia,El futuro de la humanidad con tecnología
+21,El psicoanalista,John Katzenbach,2002,Thriller,Thriller psicológico sobre un psicoanalista amenazado
+22,Rayuela,Julio Cortázar,1963,Novela experimental,Novela innovadora con múltiples lecturas posibles
+23,El viejo y el mar,Ernest Hemingway,1952,Clásico,Un viejo pescador contra un gran pez
+24,It,Stephen King,1986,Terror,Terror en el pueblo de Derry con un payaso malvado
+25,Carrie,Stephen King,1974,Terror,Primera novela de terror de Stephen King
+26,Fundación,Isaac Asimov,1951,Ciencia ficción,Saga sobre el Imperio Galáctico y la psicohistoria
+27,"Yo, Robot",Isaac Asimov,1950,Ciencia ficción,Relatos sobre robots y las tres leyes
+28,Neuromante,William Gibson,1984,Ciencia ficción,Ciberpunk sobre hackers y realidad virtual
+29,Dune,Frank Herbert,1965,Ciencia ficción,Épica de ciencia ficción en el planeta desértico
+30,El retrato de Dorian Gray,Oscar Wilde,1890,Clásico,Un hombre que no envejece mientras su retrato sí
+31,Hamlet,William Shakespeare,1603,Teatro,Tragedia del príncipe de Dinamarca
+32,Macbeth,William Shakespeare,1606,Teatro,Ambición y poder en Escocia
+33,El guardián entre el centeno,J.D. Salinger,1951,Novela contemporánea,Alienación juvenil en Nueva York
+34,Los miserables,Victor Hugo,1862,Clásico,Redención y justicia en la Francia del siglo XIX
+35,La historia interminable,Michael Ende,1979,Fantasía,Aventura fantástica de Bastian en Fantasía
+36,Frankenstein,Mary Shelley,1818,Clásico,Creación del monstruo por Victor Frankenstein
+37,El nombre de la rosa,Umberto Eco,1980,Misterio,Misterio medieval en una abadía italiana
+38,La tregua,Mario Benedetti,1960,Novela contemporánea,Dilemas de la vida cotidiana en Montevideo
+39,El amor en los tiempos del cólera,Gabriel García Márquez,1985,Realismo mágico,Historia de amor en tiempos difíciles
+40,La casa de los espíritus,Isabel Allende,1982,Realismo mágico,Saga familiar con elementos mágicos en Chile
+41,Ensayo sobre la ceguera,José Saramago,1995,Ficción contemporánea,Epidemia de ceguera blanca y sus consecuencias
+42,La insoportable levedad del ser,Milan Kundera,1984,Novela filosófica,Reflexión sobre el amor y la existencia
+43,El extranjero,Albert Camus,1942,Existencialismo,Absurdo existencial tras un asesinato
+44,Crónica de una muerte anunciada,Gabriel García Márquez,1981,Realismo mágico,Crónica de un asesinato anunciado
+45,Los detectives salvajes,Roberto Bolaño,1998,Novela contemporánea,Búsqueda de un poeta desaparecido
+46,2666,Roberto Bolaño,2004,Novela contemporánea,Novela póstuma compleja y multifacética
+47,El túnel,Ernesto Sabato,1948,Novela psicológica,Obsesión y aislamiento psicológico
+48,Ficciones,Jorge Luis Borges,1944,Cuento,Relatos filosóficos y metafísicos
+49,El Aleph,Jorge Luis Borges,1949,Cuento,Más cuentos sobre infinito y laberintos
+50,Pedro Páramo,Juan Rulfo,1955,Realismo mágico,Realismo mágico en Comala y sus muertos
+51,Anna Karenina,León Tolstói,1877,Clásico,Tragedia de la infidelidad y la sociedad rusa
+52,Guerra y paz,León Tolstói,1869,Clásico,Épica sobre las guerras napoleónicas y la vida rusa
+53,Matar a un ruiseñor,Harper Lee,1960,Novela social,Lucha contra el racismo en el sur de EE. UU.
+54,Un mundo feliz,Aldous Huxley,1932,Distopía,Sociedad controlada por la ingeniería genética
+55,El gran Gatsby,F. Scott Fitzgerald,1925,Clásico,Crítica al sueño americano y la decadencia
+56,Moby Dick,Herman Melville,1851,Clásico,Obsesión del Capitán Ahab por la ballena blanca
+57,Los hermanos Karamázov,Fiódor Dostoyevski,1880,Clásico,Drama familiar y debate sobre la moral y la fe
+58,La metamorfosis,Franz Kafka,1915,Absurdo,Un hombre se despierta convertido en insecto
+59,Ulises,James Joyce,1922,Novela experimental,Un día en la vida de Leopold Bloom en Dublín
+60,El corazón de las tinieblas,Joseph Conrad,1899,Clásico,Viaje al interior de África y la naturaleza humana
+61,Las uvas de la ira,John Steinbeck,1939,Novela social,Familia de granjeros durante la Gran Depresión
+62,100 años de perdición,Gabriel García Márquez,1967,Realismo mágico,Obra esencial del Boom latinoamericano
+63,El color púrpura,Alice Walker,1982,Novela epistolar,Vida de una mujer afroamericana en el sur
+64,El péndulo de Foucault,Umberto Eco,1988,Misterio,Conspiraciones y esoterismo en Milán
+65,Drácula,Bram Stoker,1897,Terror,El vampiro Conde Drácula y sus víctimas
+66,Mujercitas,Louisa May Alcott,1868,Novela de formación,Vida de las hermanas March en Nueva Inglaterra
+67,Rebelión en la granja,George Orwell,1945,Sátira política,Fábula sobre el comunismo soviético
+68,Veinte mil leguas de viaje submarino,Julio Verne,1870,Ciencia ficción,Aventuras del Capitán Nemo en el Nautilus
+69,La isla del tesoro,Robert Louis Stevenson,1883,Aventura,Búsqueda de un tesoro pirata
+70,Alicia en el país de las maravillas,Lewis Carroll,1865,Fantasía,Aventuras de Alicia en un mundo surrealista
+71,Madame Bovary,Gustave Flaubert,1856,Realismo,Adulterio y desilusión en la vida provincial francesa
+72,Jane Eyre,Charlotte Brontë,1847,Gótico,Historia de una institutriz y su misterioso empleador
+73,Cumbres borrascosas,Emily Brontë,1847,Gótico,Romance trágico e intenso en los páramos
+74,El idiota,Fiódor Dostoyevski,1869,Novela psicológica,El "hombre positivamente hermoso"
+75,El proceso,Franz Kafka,1925,Absurdo,Juicio inexplicable de Josef K.
+76,Fahrenheit 451,Ray Bradbury,1953,Distopía,Sociedad donde se queman los libros
+77,Crónicas marcianas,Ray Bradbury,1950,Ciencia ficción,Colonización humana de Marte
+78,La mano izquierda de la oscuridad,Ursula K. Le Guin,1969,Ciencia ficción,Exploración de un planeta con seres andróginos
+79,El cuento de la criada,Margaret Atwood,1985,Distopía,Sociedad teocrática con mujeres oprimidas
+80,El dador,Lois Lowry,1993,Ciencia ficción juvenil,Sociedad sin dolor ni emociones
+81,El nombre del viento,Patrick Rothfuss,2007,Fantasía épica,Historia de Kvothe un legendario músico y mago
+82,Juego de tronos,George R.R. Martin,1996,Fantasía épica,Lucha por el Trono de Hierro
+83,El marciano,Andy Weir,2011,Ciencia ficción,Astronauta abandonado intenta sobrevivir en Marte
+84,Ready Player One,Ernest Cline,2011,Ciencia ficción,Búsqueda de un huevo de Pascua en un mundo virtual
+85,Los pilares de la Tierra,Ken Follett,1989,Novela histórica,Construcción de una catedral medieval
+86,Shogun,James Clavell,1975,Novela histórica,Inglés en el Japón feudal
+87,Seda,Alessandro Baricco,1996,Ficción histórica,Comerciante francés de gusanos de seda
+88,Como agua para chocolate,Laura Esquivel,1989,Realismo mágico,Historia de amor y cocina en México
+89,Siddhartha,Hermann Hesse,1922,Filosofía,Búsqueda de la iluminación espiritual
+90,Demian,Hermann Hesse,1919,Novela psicológica,Desarrollo de Emil Sinclair
+91,Narciso y Goldmundo,Hermann Hesse,1930,Novela filosófica,Contraste entre el espíritu y el cuerpo
+92,El lobo estepario,Hermann Hesse,1927,Novela filosófica,Conflicto entre la humanidad y el espíritu
+93,Tokio Blues (Norwegian Wood),Haruki Murakami,1987,Novela contemporánea,Nostalgia y pérdida en el Japón
+94,Kafka en la orilla,Haruki Murakami,2002,Realismo mágico,Viaje de un joven que huye de casa
+95,El fin de la infancia,Arthur C. Clarke,1953,Ciencia ficción,Llegada de los Superseñores a la Tierra
+96,2001: Una odisea del espacio,Arthur C. Clarke,1968,Ciencia ficción,Evolución humana y un monolito misterioso
+97,Solaris,Stanisław Lem,1961,Ciencia ficción,Estación espacial orbitando un planeta oceánico sensible
+98,Hyperion,Dan Simmons,1989,Ciencia ficción,Peregrinaje a un planeta misterioso
+99,Las intermitencias de la muerte,José Saramago,2005,Ficción contemporánea,La muerte deja de funcionar
+100,Ensayo sobre la lucidez,José Saramago,2004,Ficción contemporánea,Continuación de Ensayo sobre la ceguera
+101,La fiesta del Chivo,Mario Vargas Llosa,2000,Novela política,Dictadura de Trujillo en República Dominicana
+102,La ciudad y los perros,Mario Vargas Llosa,1963,Novela social,Vida en un colegio militar en Perú
+103,Conversación en La Catedral,Mario Vargas Llosa,1969,Novela social,Corrupción y dictadura en Perú
+104,La muerte de Artemio Cruz,Carlos Fuentes,1962,Novela experimental,Vida de un magnate mexicano en su lecho de muerte
+105,Aura,Carlos Fuentes,1962,Gótico,Joven historiador y una misteriosa anciana
+106,Como las dos caras de la luna,Laura Esquivel,2011,Realismo mágico,Una historia de amor y fantasmas
+107,El laberinto de la soledad,Octavio Paz,1950,Ensayo,Identidad y cultura mexicana
+108,Brevísima historia del tiempo,Stephen Hawking,1988,Ciencia,Conceptos de cosmología y física
+109,Cosmos,Carl Sagan,1980,Ciencia,Exploración del universo
+110,Los dragones del Edén,Carl Sagan,1977,Ciencia,Evolución de la inteligencia humana
+111,El gen egoísta,Richard Dawkins,1976,Ciencia,Teoría de la evolución centrada en el gen
+112,El origen de las especies,Charles Darwin,1859,Ciencia,Teoría de la selección natural
+113,El mundo y sus demonios,Carl Sagan,1995,Ciencia,Defensa del pensamiento crítico
+114,Piense y hágase rico,Napoleon Hill,1937,Autoayuda,Filosofía del éxito personal
+115,El monje que vendió su Ferrari,Robin Sharma,1999,Autoayuda,Viaje espiritual y transformación personal
+116,Los siete hábitos de la gente altamente efectiva,Stephen Covey,1989,Autoayuda,Principios para la efectividad personal y profesional
+117,12 reglas para vivir,Jordan Peterson,2018,Autoayuda,Un antídoto al caos
+118,El poder del ahora,Eckhart Tolle,1997,Autoayuda,Vivir en el presente
+119,Sumergidos en el placer,Marian Keyes,1995,Ficción chick-lit,Novela humorística sobre relaciones
+120,Bridget Jones: Sobreviviré,Helen Fielding,1999,Ficción chick-lit,Diario de una treintañera soltera
+121,El exorcista,William Peter Blatty,1971,Terror,Posesión demoníaca de una niña
+122,El resplandor,Stephen King,1977,Terror,Familia aislada en un hotel embrujado
+123,Misery,Stephen King,1987,Thriller,Escritor secuestrado por su fanática número uno
+124,El silencio de los corderos,Thomas Harris,1988,Thriller,Agente del FBI persigue a un asesino serial
+125,Perdida (Gone Girl),Gillian Flynn,2012,Thriller,Misteriosa desaparición en un matrimonio
+126,La chica del tren,Paula Hawkins,2015,Thriller,Mujer alcohólica testigo de un crimen
+127,El Psicoanalista,John Katzenbach,2002,Thriller,Psicoanalista amenazado por un misterioso "R"
+128,Poderes fácticos,Noah Gordon,1980,Ficción,Historia de una familia de médicos
+129,El médico,Noah Gordon,1986,Ficción histórica,Un joven médico en la Persia medieval
+130,La Biblia,Varios,Varios,Religión,Textos sagrados del cristianismo
+131,El Corán,Varios,Siglo VII,Religión,Textos sagrados del islam
+132,La Ilíada,Homero,-800,Clásico,Guerra de Troya y la cólera de Aquiles
+133,Eneida,Virgilio,-19,Clásico,Viaje de Eneas tras la caída de Troya
+134,Don Juan Tenorio,José Zorrilla,1844,Teatro,Drama romántico sobre el seductor
+135,La vida es sueño,Pedro Calderón de la Barca,1635,Teatro,Filosofía sobre la libertad y el destino
+136,Romeo y Julieta,William Shakespeare,1597,Teatro,Tragedia de dos amantes de familias rivales
+137,Cumbres de la desilusión,Friedrich Nietzsche,1886,Filosofía,Crítica de la moral y la religión
+138,Así habló Zaratustra,Friedrich Nietzsche,1883,Filosofía,Narrativa filosófica sobre el superhombre
+139,Ética a Nicómaco,Aristóteles,-340,Filosofía,Tratado sobre la moral y la virtud
+140,El contrato social,Jean-Jacques Rousseau,1762,Filosofía política,Principios del derecho político
+141,La República,Platón,-380,Filosofía política,Diálogo sobre la justicia y el estado ideal
+142,Meditaciones,Marco Aurelio,180,Filosofía,Reflexiones del emperador romano
+143,La riqueza de las naciones,Adam Smith,1776,Economía,Fundamentos del capitalismo moderno
+144,El capital,Karl Marx,1867,Economía,Crítica de la economía política
+145,Teoría general del empleo, el interés y el dinero,John Maynard Keynes,1936,Economía Base de la macroeconomía moderna
+146,Pensar rápido pensar despacio,Daniel Kahneman,2011,Psicología,Dos sistemas de pensamiento
+147,El hombre que confundió a su mujer con un sombrero,Oliver Sacks,1985,Neurología,Casos clínicos de trastornos neurológicos
+148,Las aventuras de Tom Sawyer,Mark Twain,1876,Infantil,Travesuras en la orilla del Misisipi
+149,Las aventuras de Huckleberry Finn,Mark Twain,1884,Clásico,Crítica social y aventuras en el río
+150,El mago de Oz,L. Frank Baum,1900,Infantil,Aventura de Dorothy en un mundo mágico
